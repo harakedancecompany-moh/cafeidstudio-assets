@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harake Dance Company — Berlin</title>
+<meta name="claude:search" content="Website of a Berlin contemporary dance theatre company, in English, Arabic and German. Full-screen stage photo, mustard-yellow and black bands, repertoire cards with trailers, a year-by-year chronology, education programmes, awards and contact. Also: dance company homepage, ensemble portfolio, Tanzkompanie Website.">
+<meta name="description" content="Harake Dance Company — contemporary dance theatre, Berlin, since 2017. Founder and artistic director: Mohammed Diban.">
+<style>
+@font-face{font-family:'Cormorant Garamond';src:url(fonts/cormorant-garamond-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Cormorant Garamond';src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Cormorant Garamond';src:url(fonts/cormorant-garamond-latin-400-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:'EB Garamond';src:url(fonts/eb-garamond-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Jost';src:url(fonts/jost-latin-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:'Jost';src:url(fonts/jost-latin-500-normal.woff2) format('woff2');font-weight:500;font-display:swap}
+@font-face{font-family:'Amiri';src:url(fonts/amiri-arabic-400-normal.woff2) format('woff2');font-weight:400;font-display:swap}
+:root{color-scheme:light;--y:#e9b322;--y2:#f3c845;--k:#121110;--k2:#1c1a17;--w:#f7f2e8;--mute:#a89c86;--line:rgba(255,255,255,.14)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1!important;transform:none!important}}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--k);color:var(--w);font-family:'EB Garamond',Georgia,serif;font-size:19px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:clip}
+html[lang=ar] body{font-family:Amiri,'EB Garamond',serif;font-size:20px;line-height:1.85}
+img{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+.lab{font-family:Jost,sans-serif;font-size:12px;font-weight:500;letter-spacing:.26em;text-transform:uppercase;color:var(--y)}
+html[lang=ar] .lab{font-family:Amiri,serif;letter-spacing:0;font-size:17px;text-transform:none}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:500;line-height:1.08}
+html[lang=ar] h1,html[lang=ar] h2,html[lang=ar] h3{font-family:Amiri,serif;font-weight:400;line-height:1.35}
+h2{font-size:clamp(38px,4.8vw,62px);margin:12px 0 24px}
+section{padding:110px 0}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
+.rv.in{opacity:1;transform:none}
+.btn{display:inline-flex;align-items:center;gap:10px;font-family:Jost;font-size:12px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;text-decoration:none;padding:14px 24px;border:1px solid var(--y);color:var(--y);transition:.3s}
+.btn:hover,.btn.f{background:var(--y);color:var(--k)}
+.btn.f:hover{background:transparent;color:var(--y)}
+html[lang=ar] .btn{font-family:Amiri;letter-spacing:0;font-size:16px}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:fixed;inset:0 0 auto;z-index:30;transition:background .4s}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.logo{text-decoration:none;line-height:1;display:flex;flex-direction:column}
+.logo b{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:28px;letter-spacing:.14em;color:#fff}
+.logo span{font-family:Jost;font-size:9.5px;letter-spacing:.42em;color:var(--y);margin-top:4px}
+nav ul{display:flex;gap:28px;list-style:none}
+nav ul a{font-family:Jost;font-size:12px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:rgba(255,255,255,.85)}
+html[lang=ar] nav ul a{font-family:Amiri;letter-spacing:0;font-size:17px}
+nav ul a:hover{color:var(--y)}
+.langs{display:flex;gap:2px;border:1px solid rgba(233,179,34,.5)}
+.langs button{background:none;border:0;color:#fff;font-family:Jost;font-size:11.5px;letter-spacing:.1em;padding:7px 10px;cursor:pointer;min-height:34px}
+.langs button.on{background:var(--y);color:var(--k)}
+.burger{display:none;background:none;border:0;color:#fff;font-size:24px;cursor:pointer;width:44px;height:44px}
+nav.solid{background:rgba(18,17,16,.95);box-shadow:0 1px 0 var(--line)}
+.hero{position:relative;height:100vh;min-height:640px;overflow:hidden}
+.hero video{width:100%;height:100%;object-fit:cover;object-position:50% 50%;display:block}
+@keyframes dr{to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(18,17,16,.92) 0%,rgba(18,17,16,.35) 45%,rgba(18,17,16,.3) 80%,rgba(18,17,16,.7) 100%)}
+.hero .t{position:absolute;z-index:2;inset:auto 0 12vh}
+.hero h1{font-size:clamp(54px,9vw,124px);letter-spacing:.02em;margin:14px 0 8px;color:#fff}
+.hero h1 em{font-style:normal;color:var(--y)}
+.hero p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(21px,2.4vw,30px);color:rgba(255,255,255,.86);max-width:760px}
+html[lang=ar] .hero p{font-family:Amiri;font-style:normal}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+</style>
+<nav id="nav"><div class="wrap">
+  <a class="logo" href="#top"><b>HARAKE</b><span>DANCE COMPANY</span></a>
+  <ul id="menu">
+    <li><a href="#about" data-i="n_about">About</a></li>
+    <li><a href="#works" data-i="n_works">Repertoire</a></li>
+    <li><a href="#chronology" data-i="n_chron">Chronology</a></li>
+    <li><a href="#education" data-i="n_edu">Education</a></li>
+    <li><a href="#contact" data-i="n_contact">Contact</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:10px">
+    <div class="langs"><button data-l="en" class="on">EN</button><button data-l="ar">ع</button><button data-l="de">DE</button></div>
+    <button class="burger" id="burger" aria-label="Menu">☰</button>
+  </div>
+</div></nav>
+
+<header class="hero" id="top">
+  <video src="img/hero.mp4" poster="img/hero-poster.jpg" autoplay muted loop playsinline preload="auto" aria-label="Harake Dance Company, Tabu"></video>
+  <div class="t"><div class="wrap">
+    <div class="lab" data-i="h_lab">Contemporary dance theatre · Berlin · since 2017</div>
+    <h1>Harake <em>Dance</em> Company</h1>
+    <p data-i="h_sub">Every movement has a reason, and every reason has a history behind it.</p>
+    <div class="cta"><a class="btn f" href="#works" data-i="h_b1">Repertoire</a><a class="btn" href="#watch" data-i="h_b2">Watch</a></div>
+  </div></div>
+</header>
+
+<style>
+.yel{background:var(--y);color:var(--k)}
+.yel .lab{color:var(--k);opacity:.7}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}
+.about .big{font-family:'Cormorant Garamond',serif;font-size:clamp(28px,3vw,40px);line-height:1.25}
+html[lang=ar] .about .big{font-family:Amiri;line-height:1.6}
+.about p+p{margin-top:16px}
+.founded{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;margin-top:30px;padding-top:24px;border-top:1px solid rgba(18,17,16,.25)}
+.founded b{font-family:'Cormorant Garamond',serif;font-size:64px;line-height:1;font-weight:500}
+.founded span{font-family:Jost;font-size:12.5px;letter-spacing:.12em;text-transform:uppercase}
+html[lang=ar] .founded span{font-family:Amiri;letter-spacing:0;font-size:17px;text-transform:none}
+.stats{background:var(--k);display:grid;grid-template-columns:repeat(4,1fr)}
+.stats div{padding:46px 28px;border-inline-end:1px solid var(--line);text-align:center}
+.stats div:last-child{border:0}
+.stats b{display:block;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:58px;color:var(--y);line-height:1}
+.stats span{font-family:Jost;font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+html[lang=ar] .stats span{font-family:Amiri;letter-spacing:0;font-size:16px;text-transform:none}
+</style>
+<section id="about" class="yel"><div class="wrap about">
+  <div class="rv">
+    <div class="lab" data-i="a_lab">About the company</div>
+    <p class="big" style="margin-top:18px" data-i="a_big">Harake is a company of professional dancers and artists, creating dance theatre that brings Eastern and Western movement traditions into one contemporary language.</p>
+    <div class="founded"><b dir="ltr">29.04.2017</b><span data-i="a_founded">Founded in Berlin on<br>International Dance Day</span></div>
+  </div>
+  <div class="rv">
+    <p data-i="a_p1">Founded and directed by choreographer Mohammed Diban, Harake works with a pool of around 25 professional dancers, together with composers, light designers and media artists. Every project must be inspired and carry a deeper meaning: in our work there is a reason for every motion, and a history behind it.</p>
+    <p data-i="a_p2">We also believe that anyone can be a dancer. In our studios a trained and an untrained body meet in an honest, real space, where freedom and creation come together. What you can do is what you can be.</p>
+    <p data-i="a_p3">Our productions have been presented in Berlin and across Germany, and at the leading theatre festivals of the Arab world, in Cairo, Tunis and Manama, as well as in Spain, the Netherlands and Sweden.</p>
+  </div>
+</div></section>
+<div class="stats rv">
+  <div><b>2017</b><span data-i="s1">Founded in Berlin</span></div>
+  <div><b dir="ltr">~25</b><span data-i="s2">Dancers in the pool</span></div>
+  <div><b>10</b><span data-i="s3">Productions</span></div>
+  <div><b>7</b><span data-i="s4">Countries on stage</span></div>
+</div>
+
+<style>
+.vision{position:relative;min-height:84vh;display:flex;align-items:center;overflow:hidden}
+.vision img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;filter:grayscale(1)}
+.vision:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,17,16,.15),rgba(18,17,16,.88) 62%)}
+html[dir=rtl] .vision:after{background:linear-gradient(270deg,rgba(18,17,16,.15),rgba(18,17,16,.88) 62%)}
+.vision .wrap{position:relative;z-index:2;width:100%;display:flex;justify-content:flex-end}
+.vision .box{max-width:540px;padding:90px 0}
+.vision p{font-size:19px;color:rgba(255,255,255,.9)}
+.vision p+p{margin-top:16px}
+.vision .names{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:26px;color:var(--y);margin-top:20px}
+</style>
+<section class="vision" style="padding:0">
+  <img src="img/vision.jpg" alt="">
+  <div class="wrap"><div class="box rv">
+    <div class="lab" data-i="v_lab">Our vision</div>
+    <h2 data-i="v_h">Dance that stays with you</h2>
+    <p data-i="v_p1">We dream of sharing our culture and our way of thinking through dance productions of the highest quality, and of joining the conversation that choreographers such as Maurice Béjart, Pina Bausch and Akram Khan have been holding for decades.</p>
+    <p data-i="v_p2">We want audiences to be fully engaged, in mind and in spirit, and we teach so that our students leave the studio feeling that they truly are dancers. The people and organisations we work with share this desire for dance that is meaningful and thought-provoking, built on mutual respect and open communication.</p>
+  </div></div>
+</section>
+
+<style>
+.wh{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:50px}
+.wh p{max-width:430px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.card{background:var(--k2);border:1px solid var(--line);display:flex;flex-direction:column}
+.card .ph{aspect-ratio:4/3;overflow:hidden;background:#000}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s}
+.card:hover .ph img{transform:scale(1.05)}
+.card .bd{padding:26px 26px 24px;display:flex;flex-direction:column;flex:1}
+.card .yr{font-family:Jost;font-size:12px;letter-spacing:.2em;color:var(--y)}
+.card h3{font-size:34px;margin:6px 0 2px}
+.card .ar{font-family:Amiri;font-size:19px;color:var(--mute)}
+html[lang=ar] .card .ar{display:none}
+.card p{font-size:16.5px;color:rgba(255,255,255,.78);margin:12px 0 14px}
+.card .meta{font-family:Jost;font-size:12px;letter-spacing:.04em;color:var(--mute);border-top:1px solid var(--line);padding-top:12px;margin-top:auto}
+html[lang=ar] .card .meta{font-family:Amiri;font-size:15px}
+.card .wa{margin-top:14px;font-family:Jost;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--y);text-decoration:none;display:inline-flex;gap:8px;align-items:center}
+html[lang=ar] .card .wa{font-family:Amiri;letter-spacing:0;font-size:16px}
+.card .wa:before{content:"▶";font-size:10px}
+.card .wa:hover{color:#fff}
+.also{margin-top:34px;color:var(--mute);font-size:17px}
+.also b{color:var(--w);font-weight:400}
+</style>
+<section id="works"><div class="wrap">
+  <div class="wh rv">
+    <div><div class="lab" data-i="w_lab">Repertoire</div><h2 style="margin-bottom:0" data-i="w_h">Productions</h2></div>
+    <p data-i="w_p">From the most recent to the first. All works are created with Harake Dance Company under the direction of Mohammed Diban.</p>
+  </div>
+  <div class="grid">
+    <article class="card rv"><div class="ph"><img src="img/tabu.jpg" alt="Tabu" loading="lazy"></div><div class="bd">
+      <div class="yr">2022</div><h3>Tabu</h3><div class="ar">تابو</div>
+      <p data-i="t_tabu">On the unwritten rules that communities place on the body, and the silences that surround them.</p>
+      <div class="meta" data-i="m_tabu">Premiere: Kulturmarkthalle &amp; Uferstudios Berlin · Official competition, 30th Cairo International Festival 2023 · WeFest Berlin 2024 · Co-choreography: Bresa Ayob, Nadin Mershe</div>
+      <a class="wa" href="https://www.facebook.com/harakedancecompany/videos/697853398479941/" target="_blank" rel="noopener" data-i="watch">Watch the trailer</a></div></article>
+    <article class="card rv"><div class="ph"><img src="img/orchester.jpg" alt="Das Orchester" loading="lazy"></div><div class="bd">
+      <div class="yr">2021</div><h3>Das Orchester</h3><div class="ar">الأوركسترا</div>
+      <p data-i="t_orch">A movement piece built in close dialogue with an original composition and sound design by Lukas Kirchner.</p>
+      <div class="meta" data-i="m_orch">#wAlman Festival, Mannheim &amp; Oyoun Berlin 2021 · Festival "Keine Angst", Mühlenbergcenter · Interkulturelle Woche, Apostel-Petrus-Kirche · Kulturmarkthalle Berlin · WeFest Essen 2022</div></div></article>
+    <article class="card rv"><div class="ph"><img src="img/manifesto.jpg" alt="Manifesto" loading="lazy" style="object-position:50% 78%"></div><div class="bd">
+      <div class="yr">2020</div><h3>Manifesto</h3><div class="ar">مانيفستو</div>
+      <p data-i="t_man">A call for dignity and freedom for women, starting from Franz Kafka's letters to a girl who had lost her doll in a Berlin park.</p>
+      <div class="meta" data-i="m_man">Premiere: Uferstudios Berlin · Journées Théâtrales de Carthage, Tunis 2021 · Official competition, Cairo International Festival 2022</div>
+      <a class="wa" href="https://www.facebook.com/harakedancecompany/videos/653432105871010/" target="_blank" rel="noopener" data-i="watch">Watch the trailer</a></div></article>
+    <article class="card rv"><div class="ph"><img src="img/rita.jpg" alt="Rita / The Long Rain" loading="lazy"></div><div class="bd">
+      <div class="yr">2019</div><h3>Rita / The Long Rain</h3><div class="ar">ريتا والمطر الطويل</div>
+      <p data-i="t_rita">A duet after Mahmoud Darwish's poem: two people meet in one room, free of labels, and build a world of their own.</p>
+      <div class="meta" data-i="m_rita">Premiere: Uferstudios Berlin 2019 · Revived 2021 · Dramaturgy: Hazem Saleh</div>
+      <a class="wa" href="https://youtu.be/Bb5xIi6-kMw" target="_blank" rel="noopener" data-i="watch">Watch the trailer</a></div></article>
+    <article class="card rv"><div class="ph"><img src="img/opium.jpg" alt="Opium" loading="lazy"></div><div class="bd">
+      <div class="yr">2018</div><h3>Opium</h3><div class="ar">أفيون</div>
+      <p data-i="t_op">Opium freezes the emotions hidden inside each movement so that they can be seen: anger, denial and numbness as figures in a strange city.</p>
+      <div class="meta" data-i="m_op">Premiere: Theater im Delphi, Berlin · Cairo International Festival 2019, nominated for Best Dance Performance</div>
+      <a class="wa" href="https://www.facebook.com/harakedancecompany/videos/207586396464076/" target="_blank" rel="noopener" data-i="watch">Watch the trailer</a></div></article>
+    <article class="card rv"><div class="ph"><img src="img/hadra.jpg" alt="Hadra Hurra" loading="lazy"></div><div class="bd">
+      <div class="yr">2017</div><h3>Hadra Hurra</h3><div class="ar">حضرة حرة</div>
+      <p data-i="t_had">On presence and inner freedom: the ensemble moves from tension towards release and calm, joining Eastern performance traditions with contemporary dance.</p>
+      <div class="meta" data-i="m_had">Premiere: Uferstudios Berlin · Jury's Special Prize, Al Sawari Festival, Bahrain 2018 · Arab Theatre Festival, Tunis 2018 · Cairo 2018</div>
+      <a class="wa" href="https://www.facebook.com/harakedancecompany/videos/160365614519488/" target="_blank" rel="noopener" data-i="watch">Watch the trailer</a></div></article>
+  </div>
+  <p class="also rv" data-i="also"><b>Also in the repertoire:</b> Voices of Damascus (with Teatre Blau, INCART Mallorca 2018) · Selsal (2017) · US and The Hole (2019).</p>
+</div></section>
+
+<style>
+.watch{display:grid;grid-template-columns:1.2fr 1fr;background:var(--k2)}
+.watch .ph{position:relative;min-height:440px;background:url(img/studio.jpg) 50% 35%/cover}
+.watch .ph a{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-decoration:none}
+.watch .ph a span{width:86px;height:86px;border-radius:50%;background:var(--y);display:flex;align-items:center;justify-content:center;color:var(--k);font-size:26px;padding-inline-start:6px;transition:transform .3s}
+.watch .ph a:hover span{transform:scale(1.08)}
+.watch .tx{padding:70px 60px;display:flex;flex-direction:column;justify-content:center}
+.watch ul{list-style:none;margin-top:18px;border-top:1px solid var(--line)}
+.watch li{border-bottom:1px solid var(--line)}
+.watch li a{display:flex;justify-content:space-between;padding:13px 0;text-decoration:none;font-family:'Cormorant Garamond',serif;font-size:23px}
+.watch li a:hover{color:var(--y)}
+.watch li a small{font-family:Jost;font-size:11px;letter-spacing:.16em;color:var(--mute);align-self:center}
+</style>
+<section id="watch" class="watch" style="padding:0">
+  <div class="ph"><a href="https://youtu.be/E6rVMfhGSmw" target="_blank" rel="noopener" aria-label="Rehearsal video"><span>▶</span></a></div>
+  <div class="tx rv">
+    <div class="lab" data-i="wt_lab">Watch</div>
+    <h2 style="margin-bottom:8px" data-i="wt_h">In the studio and on stage</h2>
+    <p style="color:var(--mute)" data-i="wt_p">Rehearsal footage and trailers of the company's work.</p>
+    <ul>
+      <li><a href="https://youtu.be/E6rVMfhGSmw" target="_blank" rel="noopener"><span data-i="wt_reh">Rehearsal</span><small>YOUTUBE</small></a></li>
+      <li><a href="https://youtu.be/Bb5xIi6-kMw" target="_blank" rel="noopener"><span>Rita / The Long Rain</span><small>YOUTUBE</small></a></li>
+      <li><a href="https://www.facebook.com/harakedancecompany/videos/697853398479941/" target="_blank" rel="noopener"><span>Tabu</span><small>FACEBOOK</small></a></li>
+      <li><a href="https://www.facebook.com/harakedancecompany/videos/653432105871010/" target="_blank" rel="noopener"><span>Manifesto</span><small>FACEBOOK</small></a></li>
+      <li><a href="https://www.facebook.com/harakedancecompany/videos/207586396464076/" target="_blank" rel="noopener"><span>Opium</span><small>FACEBOOK</small></a></li>
+      <li><a href="https://www.facebook.com/harakedancecompany/videos/160365614519488/" target="_blank" rel="noopener"><span>Hadra Hurra</span><small>FACEBOOK</small></a></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.chrono{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--k);margin-top:10px}
+.yr-b{padding:26px 26px 30px 0;border-bottom:1px solid rgba(18,17,16,.2)}
+html[dir=rtl] .yr-b{padding:26px 0 30px 26px}
+.yr-b h3{font-size:46px;line-height:1;margin-bottom:12px}
+.yr-b ul{list-style:none}
+.yr-b li{font-size:16.5px;line-height:1.5;padding:6px 0 6px 16px;position:relative}
+html[dir=rtl] .yr-b li{padding:6px 16px 6px 0}
+.yr-b li:before{content:"";position:absolute;inset-inline-start:0;top:15px;width:6px;height:6px;background:var(--k);border-radius:50%}
+</style>
+<section id="chronology" class="yel"><div class="wrap">
+  <div class="rv"><div class="lab" data-i="c_lab">Chronology</div><h2 data-i="c_h">2017 – 2025</h2></div>
+  <div class="chrono" id="chrono"></div>
+</div></section>
+
+<style>
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.edu .img{aspect-ratio:3/2;background:url(img/studio2.jpg) 50% 75%/cover}
+.prog{margin-top:26px;border-top:1px solid var(--line)}
+.prog div{display:grid;grid-template-columns:110px 1fr;gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.prog b{font-family:Jost;font-weight:500;font-size:13px;letter-spacing:.1em;color:var(--y);padding-top:4px}
+.prog h4{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:25px;line-height:1.2}
+html[lang=ar] .prog h4{font-family:Amiri}
+.prog p{font-size:16px;color:var(--mute)}
+</style>
+<section id="education"><div class="wrap edu">
+  <div class="img rv" role="img" aria-label="Harake Dance Company curtain call"></div>
+  <div class="rv">
+    <div class="lab" data-i="e_lab">Education &amp; community</div>
+    <h2 data-i="e_h">Anyone can be a dancer</h2>
+    <p data-i="e_p">Alongside its productions, Harake runs long-term programmes of about six months for professional dancers, amateurs and the wider public, in partnership with Salam e.V. Each ends in a public presentation.</p>
+    <div class="prog">
+      <div><b>2025</b><span><h4>Tell Us</h4><p data-i="e_1">Open workshops where audience ideas become short pieces · BBK Linde Reinickendorf</p></span></div>
+      <div><b>2021 · 2024</b><span><h4>Stepping Stones</h4><p data-i="e_2">Movement with light, projection and live music · Uferstudios &amp; BBK Linde</p></span></div>
+      <div><b>2023</b><span><h4>Tanz ist Leben</h4><p data-i="e_3">Intensive programme with professional dancers · Theaterhaus Berlin Mitte</p></span></div>
+      <div><b>2022</b><span><h4>Tanz mal Interkulturell</h4><p data-i="e_4">Movement traditions from many cultures in one performance · Uferstudios</p></span></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.rec{display:grid;grid-template-columns:1fr 1fr;gap:60px}
+.aw{border-inline-start:3px solid var(--y);padding:4px 0 4px 22px;margin-bottom:26px}
+html[dir=rtl] .aw{padding:4px 22px 4px 0}
+.aw .lab{font-size:11px}
+.aw h4{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:27px;line-height:1.2;margin:4px 0}
+html[lang=ar] .aw h4{font-family:Amiri}
+.aw p{font-size:16.5px;color:var(--mute)}
+.bell{position:relative}
+.bell img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.bell p{font-size:15px;color:var(--mute);margin-top:10px}
+.sup{margin-top:34px;padding-top:24px;border-top:1px solid var(--line);font-size:16.5px;color:var(--mute)}
+.sup b{color:var(--w);font-weight:400}
+</style>
+<section id="recognition" style="background:var(--k2)"><div class="wrap">
+  <div class="rv"><div class="lab" data-i="r_lab">Recognition</div><h2 data-i="r_h">Awards &amp; honours</h2></div>
+  <div class="rec">
+    <div class="rv">
+      <div class="aw"><div class="lab">Bahrain · 2018</div><h4 data-i="r_1h">Abdullah Al-Saadawy Jury's Special Prize</h4><p data-i="r_1p">Al Sawari International Youth Theatre Festival, for Hadra Hurra</p></div>
+      <div class="aw"><div class="lab">Tunis · 2018</div><h4 data-i="r_2h">Nomination, Best Dance Performance</h4><p data-i="r_2p">Arab Theatre Festival, for Hadra Hurra</p></div>
+      <div class="aw"><div class="lab">Cairo · 2019</div><h4 data-i="r_3h">Nomination, Best Dance Performance</h4><p data-i="r_3p">Cairo International Festival for Contemporary &amp; Experimental Theatre, for Opium</p></div>
+      <p class="sup" data-i="sup"><b>Supported by</b> the German Federal Foreign Office, the Goethe-Institut, the German Embassy in Tunis and Salam e.V.</p>
+    </div>
+    <div class="bell rv"><img src="img/bellevue.jpg" alt="" loading="lazy"><p data-i="bell">Harake Dance Company at the Bürgerfest of the Federal President, Schloss Bellevue, Berlin, 2019</p></div>
+  </div>
+</div></section>
+
+<style>
+.dir{display:grid;grid-template-columns:.9fr 1.1fr;gap:70px;align-items:center}
+.dir blockquote{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(28px,3.2vw,42px);line-height:1.25;color:var(--y)}
+html[lang=ar] .dir blockquote{font-family:Amiri;font-style:normal;line-height:1.6}
+.dir cite{display:block;margin-top:16px;font-style:normal;font-family:Jost;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--mute)}
+.dir p{color:rgba(255,255,255,.85)}
+.dir p+p{margin-top:14px}
+</style>
+<section id="director"><div class="wrap dir">
+  <div class="rv"><blockquote data-i="q">“Choreography is the construction of a whole theatrical work. The design of movement comes last.”</blockquote><cite data-i="d_name">Mohammed Diban</cite></div>
+  <div class="rv">
+    <div class="lab" data-i="d_lab">Founder &amp; artistic director</div>
+    <h2 style="margin-bottom:16px" data-i="d_name">Mohammed Diban</h2>
+    <p data-i="d_p1">Director and choreographer, trained in dance and choreography at the Higher Institute of Dramatic Arts. He shapes each Harake production from the idea outwards: body, music, costume, light and character first, the steps last.</p>
+    <p data-i="d_p2">His current research, Heritage in Motion, explores how living performing heritage can be carried into contemporary movement theatre through stage technology.</p>
+    <a class="btn" style="margin-top:24px" href="https://mohammeddiban.com" target="_blank" rel="noopener">mohammeddiban.com ↗</a>
+  </div>
+</div></section>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:260px;gap:8px;padding:0 8px}
+.gal div{overflow:hidden;background:#000}
+.gal div:nth-child(1){grid-column:span 2;grid-row:span 2}
+.gal div:nth-child(6){grid-column:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform 1.4s}
+.gal div:hover img{transform:scale(1.05)}
+</style>
+<div class="gal">
+  <div><img src="img/g4.jpg" alt="" loading="lazy"></div>
+  <div><img src="img/g1.jpg" alt="" loading="lazy"></div>
+  <div><img src="img/g3.jpg" alt="" loading="lazy" style="object-position:50% 30%"></div>
+  <div><img src="img/g2.jpg" alt="" loading="lazy"></div>
+  <div><img src="img/g6.jpg" alt="" loading="lazy"></div>
+  <div><img src="img/g5.jpg" alt="" loading="lazy"></div>
+</div>
+
+<style>
+.contact{text-align:center;padding:120px 0 90px}
+.contact .mail{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(28px,4vw,50px);text-decoration:none;border-bottom:2px solid var(--k)}
+.contact .rows{margin-top:28px;font-family:Jost;font-size:14px;letter-spacing:.06em;line-height:2}
+.soc{display:flex;justify-content:center;gap:14px;margin-top:28px}
+.soc a{width:48px;height:48px;border:1.5px solid var(--k);border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;transition:.3s}
+.soc a:hover{background:var(--k);color:var(--y)}
+.soc svg{width:20px;height:20px;fill:currentColor}
+footer{background:var(--k);padding:26px 0;font-family:Jost;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer a{color:var(--y);text-decoration:none}
+</style>
+<section id="contact" class="yel contact"><div class="wrap rv">
+  <div class="lab" data-i="ct_lab">Contact</div>
+  <h2 data-i="ct_h">Invite us to your stage</h2>
+  <p style="max-width:600px;margin:0 auto 30px" data-i="ct_p">For festivals, venues, productions, workshops and collaborations.</p>
+  <a class="mail" href="mailto:info@harakedancecompany.com">info@harakedancecompany.com</a>
+  <div class="rows">Berlin · Germany</div>
+  <div class="soc">
+    <a href="https://www.instagram.com/harakedancecompany/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a>
+    <a href="https://www.facebook.com/harakedancecompany" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4h-3V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg></a>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© 2017–2026 Harake Dance Company · Berlin</span><span><span data-i="f_dir">Artistic director</span>: <a href="https://mohammeddiban.com" target="_blank" rel="noopener">Mohammed Diban</a></span></div></footer>
+
+<style>
+@media(max-width:900px){
+ body{font-size:17.5px}
+ .wrap{padding:0 22px}
+ section{padding:80px 0}
+ nav ul{display:none;position:absolute;top:72px;inset-inline:0;flex-direction:column;gap:0;background:var(--k);border-bottom:1px solid var(--line)}
+ nav ul.open{display:flex}
+ nav ul a{display:block;padding:15px 22px}
+ .burger{display:block}
+ .about,.edu,.rec,.dir,.watch{grid-template-columns:1fr;gap:40px}
+ .stats{grid-template-columns:1fr 1fr}
+ .stats div:nth-child(2){border:0}
+ .stats div{padding:32px 14px;border-bottom:1px solid var(--line)}
+ .wh{display:block}
+ .grid{grid-template-columns:1fr}
+ .chrono{grid-template-columns:1fr}
+ .watch .ph{min-height:280px}
+ .watch .tx{padding:50px 22px}
+ .vision:after,html[dir=rtl] .vision:after{background:rgba(18,17,16,.78)}
+ .vision .box{padding:70px 0}
+ .gal{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+ .gal div:nth-child(1){grid-column:span 2;grid-row:span 1}
+ .edu .img{aspect-ratio:3/2}
+ .founded b{font-size:48px}
+ .founded span{flex-basis:100%}
+}
+</style>
+
+<script>
+{
+const CH={
+en:[["2025",["Tell Us — open audience workshops, BBK Linde Reinickendorf, with Salam e.V."]],
+["2024",["Tabu at WeFest Festival, Berlin","Stepping Stones — workshop programme, BBK Linde Reinickendorf"]],
+["2023",["Tabu in the official competition, 30th Cairo International Festival for Contemporary & Experimental Theatre","Tanz ist Leben — intensive programme, open showing at Theaterhaus Berlin Mitte"]],
+["2022",["Premiere of Tabu, Kulturmarkthalle & Uferstudios Berlin","Manifesto in the official competition, Cairo International Festival","Das Orchester at Festival “Keine Angst” (Mühlenbergcenter), Interkulturelle Woche (Apostel-Petrus-Kirche), Kulturmarkthalle Berlin and WeFest Essen","Tanz mal Interkulturell — workshop programme, Uferstudios"]],
+["2021",["Manifesto at the Journées Théâtrales de Carthage, Tunis","Das Orchester at the #wAlman Festival, Mannheim and Berlin","Rita / The Long Rain revived at Uferstudios Berlin","Stepping Stones — workshop programme, Uferstudios"]],
+["2020",["Premiere of Manifesto, Uferstudios Berlin","Hadra Hurra at Festival für Freunde, Dahnsdorf","Accent — a platform for emerging artists, organised by Harake","Tranås Fringe Festival, Sweden"]],
+["2019",["Opium at the Cairo International Festival for Contemporary & Experimental Theatre","Performance at the Bürgerfest of the Federal President, Schloss Bellevue, Berlin","Hadra Hurra at the Kritnet conference, Ost-Passage Theater Leipzig","Premieres of Rita / The Long Rain, US and The Hole, Uferstudios Berlin"]],
+["2018",["Premiere of Opium, Theater im Delphi, Berlin","Hadra Hurra at the Cairo International Festival","Hadra Hurra at the Al Sawari Festival, Bahrain — Jury's Special Prize","Hadra Hurra at the Arab Theatre Festival, Tunis","Voices of Damascus with Teatre Blau, INCART, Mallorca"]],
+["2017",["Harake Dance Company founded in Berlin, 29 April","Premiere of Hadra Hurra, Uferstudios Berlin","Premiere of Selsal, Berlin","Dancing on the Edge festival, Netherlands — Meet the Artist"]]],
+ar:[["2025",["«احكيلنا» (Tell Us) — ورش مفتوحة للجمهور، BBK Linde رايننكندورف، مع Salam e.V."]],
+["2024",["«تابو» في مهرجان WeFest، برلين","«حجارة العبور» (Stepping Stones) — برنامج ورش، BBK Linde رايننكندورف"]],
+["2023",["«تابو» في المسابقة الرسمية للدورة الثلاثين من مهرجان القاهرة الدولي للمسرح المعاصر والتجريبي","«الرقص حياة» (Tanz ist Leben) — برنامج مكثّف، عرض مفتوح في Theaterhaus برلين ميتّه"]],
+["2022",["العرض الأول لـ«تابو»، Kulturmarkthalle وUferstudios برلين","«مانيفستو» في المسابقة الرسمية لمهرجان القاهرة الدولي","«الأوركسترا» في مهرجان «لا تخف» ومهرجان الأسبوع بين الثقافات وKulturmarkthalle برلين وWeFest إيسن","«رقص بين الثقافات» (Tanz mal Interkulturell) — برنامج ورش، Uferstudios"]],
+["2021",["«مانيفستو» في أيام قرطاج المسرحية، تونس","«الأوركسترا» في مهرجان #wAlman، مانهايم وبرلين","إعادة تقديم «ريتا والمطر الطويل»، Uferstudios برلين","«حجارة العبور» — برنامج ورش، Uferstudios"]],
+["2020",["العرض الأول لـ«مانيفستو»، Uferstudios برلين","«حضرة حرة» في مهرجان Für Freunde، دانسدورف","منصة «أكسنت» للفنانين الصاعدين، بتنظيم من حركة","مهرجان Tranås Fringe، السويد"]],
+["2019",["«أفيون» في مهرجان القاهرة الدولي للمسرح المعاصر والتجريبي","عرض في احتفال الرئيس الاتحادي الألماني، قصر بلفيو، برلين","«حضرة حرة» في مؤتمر Kritnet، مسرح Ost-Passage لايبزيغ","العروض الأولى لـ«ريتا والمطر الطويل» و«US» و«The Hole»، Uferstudios برلين"]],
+["2018",["العرض الأول لـ«أفيون»، مسرح Delphi، برلين","«حضرة حرة» في مهرجان القاهرة الدولي","«حضرة حرة» في مهرجان الصواري، البحرين — جائزة لجنة التحكيم الخاصة","«حضرة حرة» في مهرجان المسرح العربي، تونس","«أصوات دمشق» مع Teatre Blau، مهرجان INCART، مايوركا"]],
+["2017",["تأسيس فرقة حركة للرقص في برلين، 29 نيسان","العرض الأول لـ«حضرة حرة»، Uferstudios برلين","العرض الأول لـ«سلسال»، برلين","مهرجان Dancing on the Edge، هولندا — لقاء مع الفنان"]]],
+de:[["2025",["Tell Us — offene Publikumsworkshops, BBK Linde Reinickendorf, mit Salam e.V."]],
+["2024",["Tabu beim WeFest Festival, Berlin","Stepping Stones — Workshopprogramm, BBK Linde Reinickendorf"]],
+["2023",["Tabu im offiziellen Wettbewerb des 30. Cairo International Festival for Contemporary & Experimental Theatre","Tanz ist Leben — Intensivprogramm, offenes Showing im Theaterhaus Berlin Mitte"]],
+["2022",["Premiere von Tabu, Kulturmarkthalle & Uferstudios Berlin","Manifesto im offiziellen Wettbewerb, Cairo International Festival","Das Orchester beim Festival „Keine Angst“ (Mühlenbergcenter), der Interkulturellen Woche (Apostel-Petrus-Kirche), in der Kulturmarkthalle Berlin und beim WeFest Essen","Tanz mal Interkulturell — Workshopprogramm, Uferstudios"]],
+["2021",["Manifesto bei den Journées Théâtrales de Carthage, Tunis","Das Orchester beim #wAlman Festival, Mannheim und Berlin","Wiederaufnahme von Rita / The Long Rain, Uferstudios Berlin","Stepping Stones — Workshopprogramm, Uferstudios"]],
+["2020",["Premiere von Manifesto, Uferstudios Berlin","Hadra Hurra beim Festival für Freunde, Dahnsdorf","Accent — Plattform für junge Künstler:innen, organisiert von Harake","Tranås Fringe Festival, Schweden"]],
+["2019",["Opium beim Cairo International Festival for Contemporary & Experimental Theatre","Auftritt beim Bürgerfest des Bundespräsidenten, Schloss Bellevue, Berlin","Hadra Hurra bei der Kritnet-Konferenz, Ost-Passage Theater Leipzig","Premieren von Rita / The Long Rain, US und The Hole, Uferstudios Berlin"]],
+["2018",["Premiere von Opium, Theater im Delphi, Berlin","Hadra Hurra beim Cairo International Festival","Hadra Hurra beim Al Sawari Festival, Bahrain — Sonderpreis der Jury","Hadra Hurra beim Arab Theatre Festival, Tunis","Voices of Damascus mit Teatre Blau, INCART, Mallorca"]],
+["2017",["Gründung der Harake Dance Company in Berlin am 29. April","Premiere von Hadra Hurra, Uferstudios Berlin","Premiere von Selsal, Berlin","Festival Dancing on the Edge, Niederlande — Meet the Artist"]]]};
+
+const T={
+ar:{n_about:"عن الفرقة",n_works:"الأعمال",n_chron:"المسيرة",n_edu:"التعليم",n_contact:"تواصل",
+h_lab:"مسرح رقص معاصر · برلين · منذ 2017",h_sub:"لكل حركة سبب، ولكل سبب حكاية.",h_b1:"الأعمال",h_b2:"شاهد",
+a_lab:"عن الفرقة",a_big:"حركة فرقة من الراقصين والفنانين المحترفين، تصنع مسرح رقص يجمع تقاليد الحركة الشرقية والغربية في لغة معاصرة واحدة.",a_founded:"تأسست في برلين<br>في اليوم العالمي للرقص",
+a_p1:"أسّسها ويديرها مصمم الرقص محمد ديبان، وتعمل حركة مع مجموعة من نحو 25 راقصاً وراقصة محترفين، إلى جانب مؤلفين موسيقيين ومصممي إضاءة وفناني وسائط. كل مشروع يجب أن يكون ملهماً وأن يحمل معنى أعمق: في عملنا لكل حركة سبب، ووراءها حكاية.",
+a_p2:"ونؤمن أيضاً بأن كل إنسان يمكن أن يكون راقصاً. في استوديوهاتنا يلتقي الجسد المدرَّب وغير المدرَّب في مساحة صادقة وحقيقية، تجتمع فيها الحرية والإبداع. ما تستطيع فعله هو ما تستطيع أن تكونه.",
+a_p3:"قُدّمت أعمالنا في برلين ومدن ألمانية عديدة، وفي أبرز مهرجانات المسرح في العالم العربي، في القاهرة وتونس والمنامة، وكذلك في إسبانيا وهولندا والسويد.",
+s1:"تأسست في برلين",s2:"راقصاً في مجموعة الفرقة",s3:"إنتاجاً",s4:"دول قُدّمت فيها العروض",
+v_lab:"رؤيتنا",v_h:"رقص يبقى معك",v_p1:"نحلم بأن نشارك ثقافتنا وطريقة تفكيرنا عبر عروض رقص بأعلى جودة، وأن ننضم إلى الحوار الذي يخوضه منذ عقود مصممو رقص مثل موريس بيجار وبينا باوش وأكرم خان.",
+v_p2:"نريد جمهوراً حاضراً بكامل عقله وروحه، ونعلّم كي يخرج طلابنا من الاستوديو وهم يشعرون بأنهم راقصون حقاً. ويشاركنا الأشخاص والمؤسسات الذين نعمل معهم هذه الرغبة في رقص ذي معنى يثير التفكير، قائم على الاحترام المتبادل والتواصل المفتوح.",
+w_lab:"الأعمال",w_h:"الإنتاجات",w_p:"من الأحدث إلى الأول. جميع الأعمال من إنتاج فرقة حركة للرقص بإدارة محمد ديبان.",
+t_tabu:"عن القواعد غير المكتوبة التي تفرضها المجتمعات على الجسد، وعن الصمت الذي يحيط بها.",m_tabu:"العرض الأول: Kulturmarkthalle وUferstudios برلين · المسابقة الرسمية، مهرجان القاهرة الدولي الثلاثون 2023 · WeFest برلين 2024 · تصميم مشترك: بريزا أيوب، نادين مرشه",
+t_orch:"عمل حركي بُني في حوار وثيق مع تأليف موسيقي وتصميم صوتي أصلي للوكاس كيرشنر.",m_orch:"مهرجان #wAlman، مانهايم وOyoun برلين 2021 · مهرجان «لا تخف» · الأسبوع بين الثقافات · Kulturmarkthalle برلين · WeFest إيسن 2022",
+t_man:"دعوة إلى كرامة المرأة وحريتها، تنطلق من رسائل فرانز كافكا إلى طفلة أضاعت دميتها في حديقة ببرلين.",m_man:"العرض الأول: Uferstudios برلين · أيام قرطاج المسرحية، تونس 2021 · المسابقة الرسمية، مهرجان القاهرة الدولي 2022",
+t_rita:"ثنائي عن قصيدة محمود درويش: شخصان يلتقيان في غرفة واحدة، بلا تصنيفات، ويبنيان عالمهما الخاص.",m_rita:"العرض الأول: Uferstudios برلين 2019 · إعادة تقديم 2021 · دراماتورجيا: حازم صالح",
+t_op:"«أفيون» يجمّد المشاعر المختبئة داخل كل حركة كي تُرى: الغضب والإنكار والخدر كشخصيات في مدينة غريبة.",m_op:"العرض الأول: مسرح Delphi، برلين · مهرجان القاهرة الدولي 2019، ترشيح لجائزة أفضل عرض رقص",
+t_had:"عن الحضور والحرية الداخلية: تنتقل المجموعة من التوتر نحو الانعتاق والسكينة، جامعةً تقاليد الأداء الشرقية مع الرقص المعاصر.",m_had:"العرض الأول: Uferstudios برلين · جائزة لجنة التحكيم الخاصة، مهرجان الصواري، البحرين 2018 · مهرجان المسرح العربي، تونس 2018 · القاهرة 2018",
+watch:"شاهد المقطع الدعائي",also:"<b>أعمال أخرى في الريبرتوار:</b> أصوات دمشق (مع Teatre Blau، مهرجان INCART مايوركا 2018) · سلسال (2017) · US وThe Hole (2019).",
+wt_lab:"شاهد",wt_h:"في الاستوديو وعلى الخشبة",wt_p:"مقاطع من البروفات ومقاطع دعائية لأعمال الفرقة.",wt_reh:"البروفات",
+c_lab:"المسيرة",c_h:"2017 – 2025",
+e_lab:"التعليم والمجتمع",e_h:"كل إنسان يمكن أن يكون راقصاً",e_p:"إلى جانب إنتاجاتها، تقدّم حركة برامج طويلة تمتد نحو ستة أشهر للراقصين المحترفين والهواة والجمهور، بالشراكة مع Salam e.V. وينتهي كل برنامج بعرض أمام الجمهور.",
+e_1:"ورش مفتوحة تتحول فيها أفكار الجمهور إلى عروض قصيرة · BBK Linde رايننكندورف",e_2:"الحركة مع الإضاءة والإسقاط الضوئي والموسيقى الحية · Uferstudios وBBK Linde",e_3:"برنامج مكثّف مع راقصين محترفين · Theaterhaus برلين ميتّه",e_4:"تقاليد حركية من ثقافات متعددة في عرض واحد · Uferstudios",
+r_lab:"التقدير",r_h:"الجوائز والتكريمات",r_1h:"جائزة لجنة التحكيم الخاصة باسم عبدالله السعداوي",r_1p:"مهرجان الصواري الدولي لمسرح الشباب، عن «حضرة حرة»",r_2h:"ترشيح لجائزة أفضل عرض رقص",r_2p:"مهرجان المسرح العربي، عن «حضرة حرة»",r_3h:"ترشيح لجائزة أفضل عرض رقص",r_3p:"مهرجان القاهرة الدولي للمسرح المعاصر والتجريبي، عن «أفيون»",
+sup:"<b>بدعم من</b> وزارة الخارجية الألمانية ومعهد غوته والسفارة الألمانية في تونس وSalam e.V.",bell:"فرقة حركة في احتفال الرئيس الاتحادي الألماني، قصر بلفيو، برلين، 2019",
+d_name:"محمد ديبان",q:"«تصميم الرقص هو بناء العمل المسرحي كاملاً. وتصميم الحركة يأتي في النهاية.»",d_lab:"المؤسس والمدير الفني",
+d_p1:"مخرج ومصمم رقص، درس الرقص وتصميم الرقص في المعهد العالي للفنون المسرحية. يبني كل عمل لحركة انطلاقاً من الفكرة: الجسد والموسيقى والأزياء والإضاءة والشخصية أولاً، والخطوات في النهاية.",
+d_p2:"يبحث حالياً في مشروع «التراث في حركة»، عن كيفية نقل التراث الأدائي الحي إلى مسرح الحركة المعاصر عبر تقنيات الخشبة.",
+ct_lab:"تواصل",ct_h:"ادعونا إلى خشبتكم",ct_p:"للمهرجانات والمسارح والإنتاجات وورش العمل والتعاون.",f_dir:"المدير الفني"},
+de:{n_about:"Über uns",n_works:"Repertoire",n_chron:"Chronik",n_edu:"Vermittlung",n_contact:"Kontakt",
+h_lab:"Zeitgenössisches Tanztheater · Berlin · seit 2017",h_sub:"Jede Bewegung hat einen Grund, und hinter jedem Grund steht eine Geschichte.",h_b1:"Repertoire",h_b2:"Ansehen",
+a_lab:"Über die Kompanie",a_big:"Harake ist eine Kompanie professioneller Tänzer:innen und Künstler:innen. Sie schafft Tanztheater, das östliche und westliche Bewegungstraditionen in einer zeitgenössischen Sprache verbindet.",a_founded:"Gegründet in Berlin<br>am Welttag des Tanzes",
+a_p1:"Gegründet und geleitet vom Choreografen Mohammed Diban, arbeitet Harake mit einem Pool von rund 25 professionellen Tänzer:innen sowie mit Komponist:innen, Lichtdesigner:innen und Medienkünstler:innen. Jedes Projekt muss inspiriert sein und eine tiefere Bedeutung tragen: Bei uns hat jede Bewegung einen Grund und eine Geschichte.",
+a_p2:"Wir glauben auch, dass jeder Mensch tanzen kann. In unseren Studios begegnen sich trainierte und untrainierte Körper in einem ehrlichen, echten Raum, in dem Freiheit und Kreation zusammenkommen. Was du tun kannst, ist, was du sein kannst.",
+a_p3:"Unsere Produktionen waren in Berlin und in ganz Deutschland zu sehen, bei den wichtigsten Theaterfestivals der arabischen Welt in Kairo, Tunis und Manama sowie in Spanien, den Niederlanden und Schweden.",
+s1:"Gegründet in Berlin",s2:"Tänzer:innen im Pool",s3:"Produktionen",s4:"Länder mit Auftritten",
+v_lab:"Unsere Vision",v_h:"Tanz, der bleibt",v_p1:"Wir träumen davon, unsere Kultur und unser Denken durch Tanzproduktionen höchster Qualität zu teilen und an dem Gespräch teilzunehmen, das Choreograf:innen wie Maurice Béjart, Pina Bausch und Akram Khan seit Jahrzehnten führen.",
+v_p2:"Wir wollen ein Publikum, das mit Kopf und Seele ganz dabei ist, und wir unterrichten so, dass unsere Teilnehmenden das Studio mit dem Gefühl verlassen, wirklich Tänzer:innen zu sein. Unsere Partner:innen teilen diesen Wunsch nach bedeutungsvollem, nachdenklichem Tanz, getragen von gegenseitigem Respekt und offener Kommunikation.",
+w_lab:"Repertoire",w_h:"Produktionen",w_p:"Von der jüngsten bis zur ersten. Alle Werke entstehen mit der Harake Dance Company unter der Leitung von Mohammed Diban.",
+t_tabu:"Über die ungeschriebenen Regeln, die Gemeinschaften dem Körper auferlegen, und das Schweigen, das sie umgibt.",m_tabu:"Premiere: Kulturmarkthalle & Uferstudios Berlin · Offizieller Wettbewerb, 30. Cairo International Festival 2023 · WeFest Berlin 2024 · Ko-Choreografie: Bresa Ayob, Nadin Mershe",
+t_orch:"Ein Bewegungsstück im engen Dialog mit einer Originalkomposition und einem Sounddesign von Lukas Kirchner.",m_orch:"#wAlman Festival, Mannheim & Oyoun Berlin 2021 · Festival „Keine Angst“, Mühlenbergcenter · Interkulturelle Woche, Apostel-Petrus-Kirche · Kulturmarkthalle Berlin · WeFest Essen 2022",
+t_man:"Ein Plädoyer für die Würde und Freiheit von Frauen, ausgehend von Franz Kafkas Briefen an ein Mädchen, das in einem Berliner Park seine Puppe verloren hatte.",m_man:"Premiere: Uferstudios Berlin · Journées Théâtrales de Carthage, Tunis 2021 · Offizieller Wettbewerb, Cairo International Festival 2022",
+t_rita:"Ein Duett nach Mahmoud Darwischs Gedicht: Zwei Menschen begegnen sich in einem Raum, frei von Etiketten, und bauen sich eine eigene Welt.",m_rita:"Premiere: Uferstudios Berlin 2019 · Wiederaufnahme 2021 · Dramaturgie: Hazem Saleh",
+t_op:"Opium friert die in jeder Bewegung verborgenen Gefühle ein, damit sie sichtbar werden: Wut, Verleugnung und Taubheit als Figuren einer fremden Stadt.",m_op:"Premiere: Theater im Delphi, Berlin · Cairo International Festival 2019, nominiert als beste Tanzproduktion",
+t_had:"Über Präsenz und innere Freiheit: Das Ensemble bewegt sich von Anspannung zu Lösung und Ruhe und verbindet östliche Performancetraditionen mit zeitgenössischem Tanz.",m_had:"Premiere: Uferstudios Berlin · Sonderpreis der Jury, Al Sawari Festival, Bahrain 2018 · Arab Theatre Festival, Tunis 2018 · Kairo 2018",
+watch:"Trailer ansehen",also:"<b>Außerdem im Repertoire:</b> Voices of Damascus (mit Teatre Blau, INCART Mallorca 2018) · Selsal (2017) · US und The Hole (2019).",
+wt_lab:"Ansehen",wt_h:"Im Studio und auf der Bühne",wt_p:"Probenmaterial und Trailer aus der Arbeit der Kompanie.",wt_reh:"Probe",
+c_lab:"Chronik",c_h:"2017 – 2025",
+e_lab:"Vermittlung & Community",e_h:"Jeder Mensch kann tanzen",e_p:"Neben den Produktionen leitet Harake langfristige Programme von rund sechs Monaten für Profis, Laien und ein breites Publikum, in Partnerschaft mit Salam e.V. Jedes Programm endet mit einer öffentlichen Präsentation.",
+e_1:"Offene Workshops, in denen Ideen des Publikums zu kurzen Stücken werden · BBK Linde Reinickendorf",e_2:"Bewegung mit Licht, Projektion und Live-Musik · Uferstudios & BBK Linde",e_3:"Intensivprogramm mit professionellen Tänzer:innen · Theaterhaus Berlin Mitte",e_4:"Bewegungstraditionen vieler Kulturen in einer Aufführung · Uferstudios",
+r_lab:"Anerkennung",r_h:"Preise & Ehrungen",r_1h:"Abdullah-Al-Saadawy-Sonderpreis der Jury",r_1p:"Al Sawari International Youth Theatre Festival, für Hadra Hurra",r_2h:"Nominierung, beste Tanzproduktion",r_2p:"Arab Theatre Festival, für Hadra Hurra",r_3h:"Nominierung, beste Tanzproduktion",r_3p:"Cairo International Festival for Contemporary & Experimental Theatre, für Opium",
+sup:"<b>Gefördert von</b> dem Auswärtigen Amt, dem Goethe-Institut, der Deutschen Botschaft Tunis und Salam e.V.",bell:"Harake Dance Company beim Bürgerfest des Bundespräsidenten, Schloss Bellevue, Berlin, 2019",
+q:"„Choreografie ist der Bau eines ganzen Theaterwerks. Das Bewegungsdesign kommt zuletzt.“",d_lab:"Gründer & künstlerischer Leiter",
+d_p1:"Regisseur und Choreograf, ausgebildet in Tanz und Choreografie am Höheren Institut für Dramatische Künste. Er entwickelt jede Harake-Produktion von der Idee aus: Körper, Musik, Kostüm, Licht und Figur zuerst, die Schritte zuletzt.",
+d_p2:"In seinem aktuellen Forschungsprojekt Heritage in Motion untersucht er, wie lebendiges performatives Erbe mit Bühnentechnologie in zeitgenössisches Bewegungstheater übertragen werden kann.",
+ct_lab:"Kontakt",ct_h:"Holen Sie uns auf Ihre Bühne",ct_p:"Für Festivals, Spielstätten, Produktionen, Workshops und Kooperationen.",f_dir:"Künstlerische Leitung"}};
+
+const EN={};document.querySelectorAll('[data-i]').forEach(e=>{EN[e.dataset.i]=e.innerHTML});
+const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function chrono(l){document.getElementById('chrono').innerHTML=CH[l].map(([y,a])=>`<div class="yr-b"><h3>${y}</h3><ul>${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`).join('')}
+function setL(l){
+  document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';
+  document.querySelectorAll('[data-i]').forEach(e=>{const k=e.dataset.i;e.innerHTML=l==='en'?EN[k]:(T[l][k]??EN[k])});
+  document.querySelectorAll('.langs button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+  chrono(l);try{localStorage.setItem('hk_lang',l)}catch(e){}
+}
+document.querySelectorAll('.langs button').forEach(b=>b.addEventListener('click',()=>setL(b.dataset.l)));
+let start='en';try{start=localStorage.getItem('hk_lang')||(navigator.language||'').slice(0,2)}catch(e){}
+setL(['en','ar','de'].includes(start)?start:'en');
+
+const nav=document.getElementById('nav');
+const onS=()=>nav.classList.toggle('solid',scrollY>innerHeight*.6);addEventListener('scroll',onS,{passive:true});onS();
+const menu=document.getElementById('menu');
+document.getElementById('burger').addEventListener('click',()=>{menu.classList.toggle('open');nav.classList.add('solid')});
+menu.addEventListener('click',e=>{if(e.target.tagName==='A')menu.classList.remove('open')});
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1}):null;
+document.querySelectorAll('.rv').forEach(el=>io?io.observe(el):el.classList.add('in'));
+}
+</script>
+</body>
+</html>
