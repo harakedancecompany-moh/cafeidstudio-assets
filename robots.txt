@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mohammeddiban.com/sitemap.xml
+Sitemap: https://harakedancecompany.com/sitemap.xml
